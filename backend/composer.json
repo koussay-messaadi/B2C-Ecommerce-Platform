@@ -1,0 +1,33 @@
+{
+    "name": "koussay/b2c-ecommerce-api",
+    "description": "Laravel REST API for the B2C e-commerce platform",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "laravel/framework": "^11.0",
+        "tymon/jwt-auth": "^2.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": { "Tests\\": "tests/" }
+    },
+    "scripts": {
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ]
+    },
+    "config": { "optimize-autoloader": true, "sort-packages": true },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
